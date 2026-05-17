@@ -1,0 +1,10 @@
+{
+  "val_accuracy_top1_imagenet_head": null,
+  "val_accuracy_top1_init_head": null,
+  "val_accuracy_top1_finetuned": null,
+  "n_batches": 32,
+  "batch_size": 32,
+  "layers_tuned": ["fc.bias"],
+  "total_samples": 10000,
+  "note": "Example schema only. Run validate.py to create the real results.json."
+}
